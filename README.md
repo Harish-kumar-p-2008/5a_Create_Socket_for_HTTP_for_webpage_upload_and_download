@@ -76,7 +76,8 @@ s.close()
 ![alt text](image-1.png)
 
 
+
 ![alt text](image-2.png)
 
-## Result
+## Result:
 Thus the socket for HTTP for web page upload and download created and Executed
